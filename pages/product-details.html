@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../assets/Icons/all.min.css">
+    <link rel="stylesheet" href="../assets/styles/description.css">
+    <link rel="stylesheet" href="../assets/styles/media.css">
+    <title>Description</title>
+  </head>
+  <body>
+
+
+    <!-- Start Of Nav -->
+   <div class="home-nav">
+        <nav>
+          <div class="nave-cart">
+            <div>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+            <div>
+              <h3><span>F</span>resh<span>C</span>art</h3>
+            </div>
+            <div>
+              <a href="../index.html"><button class="home-bt">Home</button></a>
+            </div>
+            <div>
+              <a href="../pages/products.html"><button class="home-bt">Product</button></a>
+            </div>
+          </div>
+      
+          <div class="nav-sign">
+            <div>
+              <a href="../pages/cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            </div>
+            <div>
+              <a href=""><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <div>
+              <a href=""><i class="fa-brands fa-facebook"></i></a>
+            </div>
+            <div>
+              <a href=""><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+            <div>
+              <a href=""><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <div>
+              <a href=""><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <div>
+              <a href=""><i class="fa-brands fa-youtube" id="yout"></i></a>
+            </div>
+            <a href="../pages/Login.html"><button class="sign-bt">SignOut</button></a>
+          </div>
+      
+          <div class="hide-part">
+            <div class="hide-dash" onclick="toggleDropdown()">
+              <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="above-dash" id="dropdownMenu">
+              <div>
+                <a href="../pages/cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+              </div>
+              <div>
+                <a href=""><i class="fa-brands fa-instagram"></i></a>
+              </div>
+              <div>
+                <a href=""><i class="fa-brands fa-facebook"></i></a>
+              </div>
+              <div>
+                <a href=""><i class="fa-brands fa-tiktok"></i></a>
+              </div>
+              <div>
+                <a href=""><i class="fa-brands fa-twitter"></i></a>
+              </div>
+              <div>
+                <a href=""><i class="fa-brands fa-linkedin"></i></a>
+              </div>
+              <div>
+                <a href=""><i class="fa-brands fa-youtube" id="yout"></i></a>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+
+    <!-- End Of Nav -->
+
+    <div class="product-details">
+      <img id="product-image" src="" alt="Product Image" />
+      <h1 id="product-name"></h1>
+      <p id="product-description"></p>
+      <p id="product-price"></p>
+      <button id="add-to-cart" onclick="addToCart()">Add To Cart</button>
+    </div>
+
+    <script>
+      const selectedProduct = JSON.parse(
+        localStorage.getItem("selectedProduct")
+      );
+
+      if (selectedProduct) {
+        document.getElementById("product-image").src = selectedProduct.image;
+        document.getElementById("product-name").innerText =
+          selectedProduct.name;
+        document.getElementById("product-description").innerText =
+          selectedProduct.description;
+        document.getElementById("product-price").innerText =
+          selectedProduct.price + "$";
+      }
+
+      //function of add to cart
+      function addToCart() {
+        // Get product details from the DOM
+        let product = {
+          id: document.getElementById("product-image").getAttribute("data-id"),
+          name: document.getElementById("product-name").textContent,
+          description: document.getElementById("product-description")
+            .textContent,
+          price: document.getElementById("product-price").textContent,
+          image: document.getElementById("product-image").src,
+        };
+
+        let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+        // Find if the product already exists in the cart
+        let existingProduct = cart.find((item) => item.id === product.id);
+
+        if (existingProduct) {
+          existingProduct.quantity += 1; // Increase quantity if already in cart
+        } else {
+          product.quantity = 1; // Set quantity for new product
+          cart.push(product);
+        }
+
+        localStorage.setItem("cart", JSON.stringify(cart));
+        alert(product.name + " added to cart!");
+      }
+
+      // Function Of Nav
+
+      function toggleDropdown() {
+        const dropdownMenu = document.getElementById("dropdownMenu");
+        if (dropdownMenu.style.display === "flex") {
+          dropdownMenu.style.display = "none";
+        } else {
+          dropdownMenu.style.display = "flex";
+        }
+      }
+
+      // End Of Function Of Nav
+    </script>
+  </body>
+</html>

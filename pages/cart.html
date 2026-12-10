@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/Icons/all.min.css">
+   ,<link rel="stylesheet" href="../assets/styles/cart.css">
+    <title>Shop cart</title>
+</head>
+<body>
+    <div class="home-nav">
+        <nav>
+          <div class="nave-cart">
+            <div>
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+            <div>
+              <h3><span>F</span>resh<span>C</span>art</h3>
+            </div>
+            <div>
+              <a href="../index.html"><button class="home-bt">Home</button></a>
+            </div>
+            <div>
+              <a href="../pages/products.html"><button class="home-bt">Product</button></a>
+            </div>
+          </div>
+      
+          <div class="nav-sign">
+            <div>
+              <a href="../pages/cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+            </div>
+            <div>
+              <a href=""><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <div>
+              <a href=""><i class="fa-brands fa-facebook"></i></a>
+            </div>
+            <div>
+              <a href=""><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+            <div>
+              <a href=""><i class="fa-brands fa-twitter"></i></a>
+            </div>
+            <div>
+              <a href=""><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+            <div>
+              <a href=""><i class="fa-brands fa-youtube" id="yout"></i></a>
+            </div>
+            <a href="../pages/Login.html"><button class="sign-bt">SignOut</button></a>
+          </div>
+      
+          <div class="hide-part">
+            <div class="hide-dash" onclick="toggleDropdown()">
+              <i class="fa-solid fa-bars"></i>
+            </div>
+            <div class="above-dash" id="dropdownMenu">
+              <div>
+                <a href="../pages/cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+              </div>
+              <div>
+                <a href=""><i class="fa-brands fa-instagram"></i></a>
+              </div>
+              <div>
+                <a href=""><i class="fa-brands fa-facebook"></i></a>
+              </div>
+              <div>
+                <a href=""><i class="fa-brands fa-tiktok"></i></a>
+              </div>
+              <div>
+                <a href=""><i class="fa-brands fa-twitter"></i></a>
+              </div>
+              <div>
+                <a href=""><i class="fa-brands fa-linkedin"></i></a>
+              </div>
+              <div>
+                <a href=""><i class="fa-brands fa-youtube" id="yout"></i></a>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+
+    <!-- End Of Nav -->
+
+
+    <section class="title">
+      <h1>Shop Cart</h1>
+  </section>
+
+   <div class="cartcontainer" id="cartContainer">
+
+   </div>
+
+    <div class="cart-footer">
+        <h2 id="totalPrice">Total: $0.00</h2>
+        <button onclick="clearCart()" class="clear-cart">Clear Cart</button>
+    </div>
+
+
+</div>
+  
+    <script src="../scripts/cart.js">
+ 
+    </script>
+</body>
+</html>

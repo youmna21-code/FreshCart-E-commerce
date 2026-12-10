@@ -1,0 +1,226 @@
+/* تنسيق خلفية الصفحة */
+.login-body {
+    background-image: url(login.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+  }
+  
+ 
+  .FORM {
+    max-width: fit-content;
+    margin: 30px auto;
+    text-align: center;
+    justify-content: center;
+  }
+  
+ 
+  .ffff {
+    box-shadow: 0 0.25rem 0.5rem 0 rgb(156, 83, 120);
+    margin: auto;
+    text-align: center;
+    justify-content: center;
+    max-width: 25rem;
+    margin-top: 10%;
+    padding: 1.875rem;
+    border-style: solid 2px;
+    border-color: rgba(202, 199, 195, 0.895);
+  }
+  
+  .ffff h2 {
+    margin-bottom: 1.25rem;
+    color: #4d444eb1;
+    font-weight: 600;
+    font-size: 1.625rem;
+  }
+  
+  .ffff input[type="Email"],
+  .ffff input[type="password"] {
+    width: 100%;
+    padding: 0.625rem;
+    margin: 0.625rem 0;
+    color: #191818;
+    box-sizing: border-box;
+    border: none;
+  }
+  
+  .ffff input[type="checkbox"] {
+    margin: 0 0.625rem 0 0;
+  }
+  
+  .ffff label {
+    font-size: 0.875rem;
+    color: #c955cb;
+  }
+  
+  /* تنسيق الأيقونات */
+  .login,
+  .fas {
+    position: absolute;
+    margin-left: -2.5rem;
+    margin-top: 1.25rem;
+    color: #0000007a;
+  }
+  
+  .ffff .foRget {
+    font-size: 0.75rem;
+    color: #c955cb;
+    cursor: pointer;
+    margin-left: 7.5rem;
+  }
+  
+  .ffff .foRget:hover {
+    text-decoration: underline;
+  }
+  
+  .ffff button[type="submit"] {
+    background-color: #4d444eb1;
+    color: rgb(247, 247, 247);
+    padding: 0.625rem 1.25rem;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1.125rem;
+    margin-top: 2rem;
+    font-weight: 400;
+  }
+  
+  .ffff input[type="submit"]:hover {
+    background-color: #010910;
+  }
+  
+  .dont {
+    color: #c955cb;
+    margin-top: 10px;
+  }
+  
+  /* تنسيق زر التسجيل */
+  .button {
+    border: none;
+    cursor: pointer;
+    height: 2.5rem;
+    width: 100%;
+    font-size: 1.125rem;
+    margin-top: 1rem;
+    font-weight: 400;
+    background-color: #4d444eb1;
+    align-content: center;
+  }
+  
+  .button a {
+    text-decoration: none;
+    color: #f5f7fa;
+  }
+  
+  .button:hover {
+    background-color: #010910;
+  }
+  
+  /* تنسيق نموذج التسجيل */
+  .register-form {
+    margin-top: 150px;
+    text-align: center;
+    justify-content: center;
+    font-family: arial;
+    max-width: 30.75rem;
+    padding: 1.875rem;
+    margin: 30px auto;
+    border: solid #433d3d50;
+    box-shadow: 0 0.25rem 0.5rem 0 rgb(156, 83, 120);
+  }
+  
+  .register-form h1 {
+    color: #433d3d;
+  }
+  
+  /* تنسيق حقول الإدخال في نموذج التسجيل */
+  .iNter input {
+    width: 95%;
+    padding: 0.625rem;
+    margin: 0.625rem 0;
+    border: none;
+    color: #191818;
+    box-sizing: border-box;
+  }
+  
+  .iNter label {
+    font-size: 0.813rem;
+    color: #565353;
+  }
+  
+  .iNter {
+    text-align: left;
+  }
+  
+  /* تنسيق زر التسجيل في نموذج التسجيل */
+  .buTTon {
+    font-size: 0.938rem;
+    font-weight: 600;
+    border: solid 2px palevioletred;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: palevioletred;
+    max-width: 20%;
+    height: auto; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 200px;
+    padding: 10px;
+    text-align: center; 
+  }
+  
+  .buTTon a {
+    text-decoration: none;
+    color: #433d3d;
+  }
+  
+  /* جعل الصفحة متجاوبة */
+  @media (max-width: 768px) {
+    .login-body {
+      background-size: auto;
+    }
+  
+    .ffff {
+      margin-top: 5%;
+      padding: 1rem;
+      max-width: 90%;
+    }
+  
+    .register-form {
+      margin-top: 50px;
+      max-width: 90%;
+      padding: 1rem;
+    }
+  
+    .buTTon {
+      max-width: 100%;
+      margin-left: 0;
+    }
+  
+    .foRget {
+      margin-left: 0;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .ffff h2 {
+      font-size: 1.25rem;
+    }
+  
+    .ffff button[type="submit"],
+    .button {
+      font-size: 1rem;
+    }
+  
+    .register-form h1 {
+      font-size: 1.5rem;
+    }
+  
+    .iNter input {
+      width: 100%;
+    }
+  }

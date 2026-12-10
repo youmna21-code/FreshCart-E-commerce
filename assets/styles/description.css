@@ -1,0 +1,259 @@
+/* Start Of Nav  */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  a {
+    text-decoration: none;
+  }
+  
+  body {
+    background-color: #f1e5d1;
+  }
+  
+  img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+  }
+  
+  .home-nav {
+    background-color: #f1e5d1; 
+    padding: 10px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .nave-cart {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .nave-cart h3 {
+    color: #dbb5b5;
+    font-size: 23px;
+  }
+  
+  .nave-cart span {
+    color: #987070;
+  }
+  
+  .nave-cart i {
+    color: #a87676;
+    font-size: 35px;
+  }
+  
+  .nave-cart button {
+    padding: 8px 16px; 
+    border: 1px solid #a87676; 
+    background-color: transparent;
+    color: #a87676;
+    border-radius: 5px;
+    transition: all 0.5s;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  
+  .nave-cart button:hover {
+    background-color: #dbb5b5;
+    color: white;
+    transform: translateY(-5px);
+  }
+  
+  .nav-sign {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+  }
+  
+  .nav-sign i {
+    color: #a87676;
+    font-size: 20px;
+    transition: all 0.5s;
+  }
+  
+  .nav-sign i:hover {
+    color: #dbb5b5;
+    transform: translateY(-5px);
+  }
+  
+  .nav-sign button {
+    padding: 8px 16px;  
+    border: 1px solid #a87676; 
+    background-color: transparent;
+    color: #a87676;
+    border-radius: 5px;
+    transition: all 0.5s;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  
+  .nav-sign button:hover {
+    background-color: #dbb5b5;
+    color: white;
+    transform: translateY(-5px);
+  }
+  
+  .hide-part {
+    display: none;
+  }
+  
+  .hide-dash {
+    cursor: pointer;
+    font-size: 1.5rem;
+    color: #a87676;
+  }
+  
+  .above-dash {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background-color: #f1e5d1; 
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  .above-dash i {
+    color: #a87676;
+    font-size: 20px;
+    transition: all 0.5s;
+  }
+  
+  .above-dash i:hover {
+    color: #dbb5b5;
+    transform: translateY(-5px);
+  }
+  
+  @media (max-width: 768px) {
+    .nav-sign {
+      display: none; 
+    }
+  
+    .hide-part {
+      display: block; 
+    }
+  
+    .nave-cart {
+      justify-content: space-between;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .nave-cart h3 {
+      font-size: 1.2rem;
+    }
+  
+    .nave-cart i {
+      font-size: 1.5rem;
+    }
+  
+    .nave-cart button {
+      padding: 6px 12px; 
+      font-size: 0.9rem;
+    }
+  
+    .above-dash {
+      top: 50px;
+      right: 10px;
+    }
+  }
+
+  /* End Of Nav  */
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+  }
+  .product-details {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    background-color: #fff;
+    border-color: #f1e5d1;
+  }
+  .product-details img {
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  .product-details h1 {
+    font-size: 2rem;
+    margin: 20px 0;
+    color: #333;
+  }
+  .product-details p {
+    font-size: 1.2rem;
+    color: #555;
+    line-height: 1.6;
+  }
+  .product-details button {
+    background-color: #754E1A;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 20px;
+    width: 100%;
+    max-width: 200px;
+  }
+  .product-details button:hover {
+    background-color: #5a3b15;
+  }
+
+  @media (max-width: 768px) {
+    .product-details {
+        max-width: 75%;
+      padding: 15px;
+    }
+    .product-details h1 {
+      font-size: 1.8rem;
+    }
+    .product-details p {
+      font-size: 1rem;
+    }
+    .product-details button {
+      font-size: 0.9rem;
+      padding: 8px 16px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .product-details {
+        max-width: 75%;
+      padding: 10px;
+    }
+    .product-details h1 {
+      font-size: 1.5rem;
+    }
+    .product-details p {
+      font-size: 0.9rem;
+    }
+    .product-details button {
+      font-size: 0.8rem;
+      padding: 6px 12px;
+    }
+  }
