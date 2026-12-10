@@ -148,7 +148,7 @@ function getDataFromDB() {
         img.style.height = "200px";
         img.style.objectFit = "cover";
     
-        link.href = "product-details.html";
+        link.href = "pages/product-details.html";
         link.addEventListener("click", function () {
             localStorage.setItem("selectedProduct", JSON.stringify(product));
         });
